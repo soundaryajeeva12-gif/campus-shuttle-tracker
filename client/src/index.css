@@ -1,0 +1,23 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f4f6f8; color: #1a1a1a; }
+.container { max-width: 720px; margin: 0 auto; padding: 12px; }
+.header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.card { background: #fff; border-radius: 10px; padding: 12px; margin: 10px 0; box-shadow: 0 1px 3px rgba(0,0,0,.1); }
+.row { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.map { height: 50vh; border-radius: 10px; margin: 10px 0; }
+input, select, textarea, button { font: inherit; padding: 10px; border-radius: 8px; border: 1px solid #ccc; width: 100%; margin: 4px 0; }
+button { background: #1f6feb; color: #fff; border: none; cursor: pointer; }
+button.secondary { background: #6b7280; }
+button.danger { background: #d73a49; }
+button.small { width: auto; padding: 6px 12px; }
+.badge { padding: 3px 10px; border-radius: 999px; font-size: 13px; color: #fff; white-space: nowrap; }
+.badge.running { background: #2da44e; }
+.badge.charging, .badge.lunch_break { background: #d29922; }
+.badge.driver_absent { background: #6b7280; }
+.badge.other { background: #8250df; }
+.muted { color: #666; font-size: 14px; margin: 4px 0; }
+.msg { background: #fff8c5; padding: 8px 12px; border-radius: 8px; }
+.auth { max-width: 380px; margin: 60px auto; }
+.checkbox { display: flex; align-items: center; gap: 8px; }
+.checkbox input { width: auto; }
+.link { background: none; color: #1f6feb; border: none; text-decoration: underline; }
